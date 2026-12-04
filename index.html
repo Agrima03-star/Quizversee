@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizVerse | Test Your Knowledge</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">Quiz<span>Verse</span></div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#leaderboard">Leaderboard</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+        <a href="#quiz" class="nav-button">Start Quiz</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+
+            <p class="tagline">✨ LEARN • PLAY • GROW</p>
+
+            <h1>
+                Challenge Your <br>
+                <span>Knowledge!</span>
+            </h1>
+
+            <p class="hero-description">
+                Ready to test your brain? Explore fun quizzes,
+                challenge yourself, and discover how much you know!
+            </p>
+
+            <a href="#quiz" class="main-button">Start Your Quiz →</a>
+
+            <p class="small-text">🎯 Learn something new every day!</p>
+
+        </div>
+
+        <div class="hero-card">
+            <div class="brain-icon">🧠</div>
+            <h2>Think Smart!</h2>
+            <p>Your next challenge is waiting for you.</p>
+
+            <div class="quiz-stats">
+                <div>
+                    <h3>10+</h3>
+                    <p>Questions</p>
+                </div>
+
+                <div>
+                    <h3>100%</h3>
+                    <p>Fun</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+
+        <div class="section-heading">
+            <p class="tagline">WHY QUIZVERSE?</p>
+            <h2>Make Learning <span>Fun!</span></h2>
+            <p>Learn new things while enjoying every question.</p>
+        </div>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <div class="feature-icon">🎮</div>
+                <h3>Fun Quizzes</h3>
+                <p>Enjoy interesting questions and test your knowledge.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🏆</div>
+                <h3>Track Your Score</h3>
+                <p>Check your score and improve with every attempt.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📚</div>
+                <h3>Learn Every Day</h3>
+                <p>Explore new topics and learn something different.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="quiz-section" id="quiz">
+        <p class="tagline">YOUR CHALLENGE STARTS HERE</p>
+        <h2>Are You <span>Ready?</span></h2>
+        <p>Get ready to answer questions and test your knowledge!</p>
+
+        <input type="text" id="playerName" class="name-input" maxlength="20"
+               placeholder="Enter your name (optional)" aria-label="Your name">
+
+        <button class="main-button" id="startBtn" type="button">
+            Let's Begin 🚀
+        </button>
+
+        <div id="quizBox" class="quiz-box" hidden>
+            <p id="questionNumber"></p>
+            <h3 id="questionText"></h3>
+
+            <div id="optionsContainer"></div>
+
+            <button id="nextBtn" class="main-button" type="button" hidden>
+                Next Question →
+            </button>
+
+            <p id="resultText" aria-live="polite"></p>
+        </div>
+    </section>
+
+    <!-- Leaderboard Section (data comes from the database) -->
+    <section class="leaderboard" id="leaderboard">
+        <p class="tagline">🏆 HALL OF FAME</p>
+        <h2>Top <span>Scores</span></h2>
+
+        <div class="leaderboard-box">
+            <table>
+                <thead>
+                    <tr><th>#</th><th>Player</th><th>Score</th></tr>
+                </thead>
+                <tbody id="leaderboardBody">
+                    <tr><td colspan="3">Loading...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>Welcome to <span>QuizVerse!</span></h2>
+        <p>
+            QuizVerse is a fun learning platform where knowledge meets
+            entertainment. Challenge yourself, learn new facts, and enjoy!
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with 💙 and 🩷 | © 2026 QuizVerse</p>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
